@@ -1,0 +1,1 @@
+Productos esperados en las categorias de generación y apropiación de nuevo conocimiento-formación de personal científico
