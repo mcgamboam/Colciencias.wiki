@@ -1,0 +1,1 @@
+Trayectoría del equipo de investigación 
