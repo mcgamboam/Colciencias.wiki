@@ -11,5 +11,18 @@ Evaluar en las instituciones educativas públicas y en las principales empresas 
 
 Identificar la manera como se han construido los imaginarios sociales, en torno a la formación política, ética y ciudadana para la construcción de la paz y la convivencia en las instituciones educativas del Distrito Lasallista Norandino, en el Área Metropolitana del Valle De Aburra.
 
+Objetivo específico 1 propuesto por la UGR
+
+Contribuir a la revisión bibliográfica y a al redacción de la fundamentación epistemológica del proyecto provechando los recursos y asesoramiento del Instituto Universitario de la Paz y los Conflictos de la Universidad de Granada.
+
+
+Objetivo específico 2 propuesto por la UGR
+
+Colaborar en el proceso de catalogación y metadatado de los recursos humanos y educativos que de localicen y selecciones en cada zona
+
+
+Objetivo específico 3 propuesto por la UGR
+
+Contribuir con el resto de universidades de la Red al diseño del Banco de Recursos en Línea que contenga los recursos humanos y materiales localizados y seleccionados.
 
  
