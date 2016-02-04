@@ -4,7 +4,7 @@ Objetivos específicos
 2.	Identificar las fortalezas, debilidades y asignaturas pendientes del posconflicto anterior en las zonas de mayor afectación.
 3.	Planificar y desarrollar un trabajo de campo con los colectivos localizados que deseen implicarse en las alianzas estratégicas zonales de fomento de la educación y cultura de paz
 4.	Catalogar a las instituciones, organismos y redes civiles que en cada zona colombiana vienen generando buenas prácticas de educación para la tolerancia y la paz, para mediante el fomento de foros de debate presenciales y a distancia
-5.	 Crear un banco naci0nal de recursos digitales derivados de tales prácticas, metadándolos para su gestión eficaz y con ello fertilizar futuras las iniciativas educativas que puedan generarse en el posconflicto.
+5.	 Crear un banco nacional de recursos digitales derivados de tales prácticas, metadándolos para su gestión eficaz y con ello fertilizar futuras las iniciativas educativas que puedan generarse en el posconflicto.
 6.  Diseñar estrategias educativas para la Recuperación, Difusión y Conservación de la Memoria de las víctimas del conflicto armado en el sur occidente colombiano.
 
 
