@@ -7,5 +7,8 @@ Objetivos específicos
 5.	 Crear un banco naci0nal de recursos digitales derivados de tales prácticas, metadándolos para su gestión eficaz y con ello fertilizar futuras las iniciativas educativas que puedan generarse en el posconflicto.
 6.  Diseñar estrategias educativas para la Recuperación, Difusión y Conservación de la Memoria de las víctimas del conflicto armado en el sur occidente colombiano.
 
+
+Identificar la manera como se han construido los imaginarios sociales, en torno a la formación política, ética y ciudadana para la construcción de la paz y la convivencia en las instituciones educativas del Distrito Lasallista Norandino, en el Área Metropolitana del Valle De Aburra.
+
 ¿Diagnosticar en las regiones colombianas el impacto del sistema educativo colombiano en los niveles de educación básica, media y superior en la formación para el trabajo y el desarrollo humano?  No comprendo cómo se puede hacer esto 
  
