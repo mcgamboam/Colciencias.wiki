@@ -1,6 +1,6 @@
 Marco conceptual de referencia
 
-Marco conceptual y metodológico:
+Marco conceptual 
 
 Colombia ha vivido en dos ocasiones el fenómeno de la violencia generalizada: el primero, durante el período 1946-1962 y el segundo desde 1985 hasta el presente. Uno de los factores que facilitó la repetición del fenómeno fue la no existencia, al final del primero, de procesos de Verdad, de Justicia, ni de Reparación a las víctimas, como garantías de no repetición. Por esta razón, es de vital importancia, para el futuro de los colombianos, realizar en el presente, estos tres procesos.
 
@@ -26,9 +26,23 @@ c.	La memoria como objeto de investigación. (Idem, p. 63).
 a.	La ubicación social de los diversos actores y sus sensibilidades,
 b.	La conformación del escenario político en el cual se encuentran insertos y 
 c.	Las luchas de sentido en las que están comprometidos. (Ídem, p. 70).
+
 7.	La autora insiste en que, “… el tiempo de las memorias no es lineal, no es cronológico o racional. Los procesos históricos ligados a las memorias de pasados conflictivos tienen momentos de mayor visibilidad y momentos de latencia, de aparente olvido o silencio”, que pueden ser rotos con la aparición de nuevos actores o nuevos escenarios políticos que construyen nuevas significaciones sobre el pasado. 
+
 8.	Finalmente, cuando se construye la memoria como objeto de estudio, “objetivada como hecho histórico”, lo relevante no es el acontecimiento por sí mismo, sino la memoria que se construye sobre él, dice E. Jelin, citando a Portelli. (ídem, p. 75). Se trata de determinar la distancia o “hueco”, entre el acontecimiento y la forma en que es construido en la memoria por los actores. “La historia ‘dura’, fáctica, de los eventos y acontecimientos que ‘realmente’ existieron se convierte en un material imprescindible pero no suficiente para comprender las maneras en que los sujetos sociales construyen sus memorias, sus narrativas y las interpretaciones de esos mismos hechos... “ni la historia se diluye en la memoria… ni la memoria debe ser descartada como dato por su volatilidad o falta de ‘objetividad’ ”. (ídem, p. 78).
 
 Los lugares de memoria: Dentro del anterior contexto deben considerarse los dispositivos culturales y comunicativos que permiten que el recuerdo pueda ser reelaborado y configurado como Memoria de tal manera que sirva para otorgar sentido al presente y al futuro. Este es el papel que juegan los monumentos, las conmemoraciones, los museos, las placas conmemorativas, los espacios y los lugares en general, (físicos o virtuales), destinados a la conservación de la memoria. 
 
 Estos dispositivos juegan un papel fundamental como medio de materialización de la Memoria dentro del campo de la acción social. Para el caso colombiano permiten concretar las presencias y sentidos del pasado en la vida presente y futura de los colombianos. 
+
+
+
+Sobre los imaginarios
+
+Emile Durkheim en su estudio sobre las representaciones colectivas, pone especial acento en el carácter inherente del dualismo entre lo material y lo ideal. En Las formas elementales de la Vida religiosa (Durkheim, 1982), propone que los imaginarios pueden impedir la práctica de las relaciones sociales en tanto que se configuran en la mente y no siempre hacen parte de la realidad . Teniendo en cuenta esto, este trabajo que pretende identificar la manera como se han construido los imaginarios sociales, en torno a la formación política, ética y ciudadana para la construcción de paz y convivencia en las instituciones educativas del Distrito Lasallista Norandino, en el Área Metropolitana del Valle De Aburra . Se asume el fenómeno de los imaginarios como una serie de sistemas simbólicos en los que se apoya y trabaja la imaginación, teniendo como base las experiencias de los agentes sociales en medio de sus espacios de interacción y en relación con su entorno, de manera muy especial entran en juego allí los deseos e intereses:
+
+La pseudo-racionalidad moderna es una de las formas históricas de lo imaginario; es arbitraria en sus fines últimos, en la medida que estos no responden a razón alguna, y es arbitraria cuando se propone a sí misma como fin, apuntar a otra cosa que a una “racionalización” formal y vacía. En este aspecto de su existencia, el mun¬do moderno está entregado a un delirio sistemático del que la autonomización de la técnica desencade¬nada, que no está “al servicio” de ningún fin asigna¬ble, es la forma más inmediatamente perceptible y la más directamente amenazadora (Castoriadis, 1997, p. 12).
+
+En ese orden de ideas, los imaginarios se configuran en las realidades como una serie de conexiones entre la usanza de los individuos, en donde la tramas de ideas, imágenes, sentimientos, creencias y proyectos comunes están disponibles en un contorno sociocultural propiamente definido. A veces lo imaginario es despectivo por que se entiende como algo por debajo de la irrealidad, por lo que aparece en el orden de lo irracional; pero parece que es el  nacimiento de un patrimonio vital que riega la vida de los individuos y los sistemas e interacciones sociedades: esto es precisamente lo esencial para la búsqueda de este trabajo de investigación.
+ 
+El trabajo se ampara de manera importante en planteamientos del pensador Cornelius Castoriadis gracias a que su perspectiva sobre la construcción de lo imaginario desde la idea de que nada en lo social aparece exclusivamente desde lo objetivo, allí habrá que tener en cuenta de manera especial la subjetividad, en la dotación del sentido. Así que, lo imaginario, no es ilusión o extracción especulativa, por el contrario pone en evidencia las  posiciones y determinaciones de los individuos, y por ello para él la racionalidad moderna es la forma encargada de conectar las exigencias necesarias y dominio perenne del silogismo (Castoriadis, 1997).
