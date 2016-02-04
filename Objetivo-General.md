@@ -1,1 +1,3 @@
 Objetivo general 
+
+Construir una red colombiana para el diseño, desarrollo y evaluación de iniciativas educativas presenciales y a distancia en entornos virtuales de naturaleza formal, no formal e informal, destinadas a educar a la ciudadanía colombiana para la convivencia en tolerancia y paz , que fomenten el  desarrollo humano y la calidad de vida de su población, prestando especial atención a la sistematización de recursos para el aprendizaje en un repositorio digital nacional, nacido de alianzas zonales establecidas con instituciones y organismos comprometidos  en la humanización del posconficto.
