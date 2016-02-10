@@ -7,7 +7,7 @@ Objetivos específicos
 5.	 Crear un banco nacional de recursos digitales derivados de tales prácticas, metadándolos para su gestión eficaz y con ello fertilizar futuras las iniciativas educativas que puedan generarse en el posconflicto.
 6.  Diseñar estrategias educativas para la Recuperación, Difusión y Conservación de la Memoria de las víctimas del conflicto armado en el sur occidente colombiano.
 
-Evaluar en las instituciones educativas públicas y en las principales empresas generadoras de empleo al interior de las regiones colombianas, el impacto de la formación en competencias laborales de los estudiantes que se traduce en formación para el trabajo y el desarrollo humano como generadores de paz,  determinado las necesidades educativas de educación terciaria a nivel regional.
+
 
 Identificar la manera como se han construido los imaginarios sociales, en torno a la formación política, ética y ciudadana para la construcción de la paz y la convivencia en las instituciones educativas del Distrito Lasallista Norandino, en el Área Metropolitana del Valle De Aburra.
 
